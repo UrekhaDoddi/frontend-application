@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend application</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="user">
+  <!-- Top Navbar -->
+  <header class="top-header sticky-top" id="mainHeader">
+    <nav class="navbar navbar-expand-lg py-2">
+      <div class="container-fluid px-3 px-lg-4">
+        <a class="navbar-brand d-flex align-items-center gap-2 mb-0" href="index.html?home=1">
+          <img src="assets/images/logo.svg" alt="Logo" class="brand-logo-img">
+          <span class="brand-subtext">Frontend Application</span>
+        </a>
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainTopNav" aria-controls="mainTopNav" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="bi bi-list fs-4"></i>
+        </button>
+        <div class="collapse navbar-collapse mt-3 mt-lg-0" id="mainTopNav">
+          <div class="center-nav-links mx-lg-auto my-2 my-lg-0">
+            <a href="html.html" class="top-nav-link">HTML</a>
+            <a href="css.html" class="top-nav-link">CSS</a>
+            <a href="bootstrap.html" class="top-nav-link">Bootstrap</a>
+            <a href="js.html" class="top-nav-link">JS</a>
+            <a href="react.html" class="top-nav-link">React</a>
+          </div>
+          <div class="d-flex align-items-center gap-2">
+            <span class="small fw-semibold me-1" id="topUserName">Student</span>
+            <button type="button" class="btn btn-outline-danger btn-sm" id="logoutBtn">Logout</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="sub-navbar-strip">
+      <div class="container-fluid px-3 px-lg-4">
+        <button type="button" class="menu-drawer-btn" data-bs-toggle="offcanvas" data-bs-target="#sideNavDrawer" aria-controls="sideNavDrawer">
+          <i class="bi bi-list"></i>
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Side Navbar Drawer -->
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="sideNavDrawer" aria-labelledby="sideNavDrawerLabel">
+    <div class="offcanvas-header border-bottom">
+      <h2 class="offcanvas-title h6 fw-bold mb-0" id="sideNavDrawerLabel">User Menu</h2>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column gap-1">
+      <a href="index.html?home=1" class="side-nav-link"><i class="bi bi-house"></i>Home</a>
+      <a href="html.html" class="side-nav-link"><i class="bi bi-filetype-html"></i>HTML</a>
+      <a href="html5.html" class="side-nav-link"><i class="bi bi-play-btn"></i>HTML5</a>
+      <a href="css.html" class="side-nav-link"><i class="bi bi-filetype-css"></i>CSS</a>
+      <a href="bootstrap.html" class="side-nav-link"><i class="bi bi-bootstrap"></i>Bootstrap</a>
+      <a href="js.html" class="side-nav-link"><i class="bi bi-filetype-js"></i>JS</a>
+      <a href="react.html" class="side-nav-link"><i class="bi bi-cpu"></i>React</a>
+      <hr>
+      <a href="user-dashboard.html" class="side-nav-link active"><i class="bi bi-person-badge"></i>User Dashboard</a>
+      <a href="admin-dashboard.html" class="side-nav-link admin-only-link d-none"><i class="bi bi-speedometer2"></i>Admin Dashboard</a>
+    </div>
+  </div>
+
+  <div class="dashboard-shell">
+    <!-- Desktop Fixed Side Navbar -->
+    <aside class="dashboard-sidebar" aria-label="User sidebar">
+      <div class="small text-muted fw-bold text-uppercase px-2">User Dashboard</div>
+      <nav class="d-flex flex-column gap-1">
+        <a href="user-dashboard.html" class="side-nav-link active"><i class="bi bi-grid"></i>Overview</a>
+        <a href="html.html" class="side-nav-link"><i class="bi bi-filetype-html"></i>HTML Module</a>
+        <a href="html5.html" class="side-nav-link"><i class="bi bi-play-btn"></i>HTML5 Module</a>
+        <a href="css.html" class="side-nav-link"><i class="bi bi-filetype-css"></i>CSS Module</a>
+        <a href="bootstrap.html" class="side-nav-link"><i class="bi bi-bootstrap"></i>Bootstrap Module</a>
+        <a href="js.html" class="side-nav-link"><i class="bi bi-filetype-js"></i>JS Module</a>
+        <a href="react.html" class="side-nav-link"><i class="bi bi-cpu"></i>React Module</a>
+      </nav>
+      <div class="mt-auto pt-3 border-top d-flex flex-column gap-1">
+        <a href="admin-dashboard.html" class="side-nav-link admin-only-link d-none"><i class="bi bi-speedometer2"></i>Admin Dashboard</a>
+        <a href="index.html?home=1" class="side-nav-link"><i class="bi bi-arrow-left"></i>Back to Home</a>
+      </div>
+    </aside>
+
+    <main class="dashboard-main">
+      <!-- Clean Welcome Header Banner -->
+      <section class="dash-hero flex-between mb-4 dash-anim-1">
+        <div class="d-flex align-items-center gap-3">
+          <div class="avatar-initial" style="width: 52px; height: 52px; font-size: 1.2rem;" id="userAvatarInitial">S</div>
+          <div>
+            <div class="d-flex align-items-center gap-2 mb-1">
+              <h1 class="h4 fw-bold mb-0">Welcome, <span id="userWelcomeName">Student</span></h1>
+              <span class="badge bg-success-subtle text-success rounded-pill d-inline-flex align-items-center gap-1 px-2 py-1 small">
+                <span class="live-pulse-dot" aria-hidden="true"></span> Active
+              </span>
+            </div>
+            <p class="text-muted small mb-0" id="userEmailHint">Track your progress across all frontend modules.</p>
+          </div>
+        </div>
+        <div class="d-flex flex-wrap gap-2">
+          <a href="html5.html" class="btn btn-outline-primary btn-sm fw-semibold">
+            <i class="bi bi-play-circle me-1"></i>Explore HTML5
+          </a>
+          <a href="index.html?home=1" class="btn btn-dark btn-sm fw-semibold px-3">
+            <i class="bi bi-grid me-1"></i>Open Modules
+          </a>
+        </div>
+      </section>
+
+      <!-- Modern KPI Cards with Icon Badges -->
+      <section class="css-kpi-grid mb-4" aria-label="User progress metrics">
+        <div class="kpi-card-modern dash-anim-1">
+          <div class="d-flex align-items-center justify-content-between">
+            <div>
+              <div class="small text-muted fw-semibold">Core Modules</div>
+              <div class="h3 fw-bold mt-1 mb-0" id="userStatModules">5</div>
+            </div>
+            <span class="dash-icon-box bg-primary-subtle text-primary"><i class="bi bi-layers"></i></span>
+          </div>
+          <div class="small text-muted mt-2">HTML, HTML5, CSS, Bootstrap, JS, React</div>
+        </div>
+
+        <div class="kpi-card-modern dash-anim-2">
+          <div class="d-flex align-items-center justify-content-between">
+            <div>
+              <div class="small text-muted fw-semibold">Completed</div>
+              <div class="h3 fw-bold mt-1 mb-0 text-success" id="userStatCompleted">2</div>
+            </div>
+            <span class="dash-icon-box bg-success-subtle text-success"><i class="bi bi-check2-circle"></i></span>
+          </div>
+          <div class="small text-muted mt-2">Modules marked done</div>
+        </div>
+
+        <div class="kpi-card-modern dash-anim-3">
+          <div class="d-flex align-items-center justify-content-between">
+            <div>
+              <div class="small text-muted fw-semibold">Completion Rate</div>
+              <div class="h3 fw-bold mt-1 mb-0 text-primary" id="userOverallPct">40%</div>
+            </div>
+            <span class="dash-icon-box bg-purple-subtle text-purple"><i class="bi bi-graph-up-arrow"></i></span>
+          </div>
+          <div class="dash-progress-track mt-2">
+            <div class="dash-progress-fill" id="userOverallBar" style="width: 40%;"></div>
+          </div>
+        </div>
+
+        <div class="kpi-card-modern dash-anim-4">
+          <div class="d-flex align-items-center justify-content-between">
+            <div>
+              <div class="small text-muted fw-semibold">Account Role</div>
+              <div class="h4 fw-bold mt-1 mb-0 text-uppercase" id="userStatRole">USER</div>
+            </div>
+            <span class="dash-icon-box bg-warning-subtle text-warning-emphasis"><i class="bi bi-shield-check"></i></span>
+          </div>
+          <div class="small text-muted mt-2">Verified browser session</div>
+        </div>
+      </section>
+
+      <div class="row g-4 mb-4">
+        <!-- Interactive 3D Flip Certificate Card -->
+        <div class="col-lg-4 dash-anim-2">
+          <div class="flip-card-3d h-100" id="userCertCard" tabindex="0" role="button" aria-label="Flip 3D certificate card" style="min-height: 225px;">
+            <div class="flip-card-inner" style="min-height: 225px;">
+              <div class="flip-card-face cert-card-front">
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="badge bg-white bg-opacity-25 rounded-pill px-3 py-1">LEARNER PASS</span>
+                  <i class="bi bi-award fs-4 text-warning"></i>
+                </div>
+                <div>
+                  <div class="small opacity-75 mb-1">Issued To</div>
+                  <div class="h4 fw-bold mb-1" id="certUserName">Student</div>
+                  <div class="small opacity-75 d-flex align-items-center gap-1">
+                    <i class="bi bi-arrow-repeat"></i>Hover or click to flip
+                  </div>
+                </div>
+              </div>
+              <div class="flip-card-face flip-card-back">
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="badge bg-primary-subtle text-primary rounded-pill px-3 py-1">FRONTEND TRACK</span>
+                  <i class="bi bi-check-circle-fill text-success fs-5"></i>
+                </div>
+                <div>
+                  <h2 class="h6 fw-bold mb-1">HTML, HTML5, CSS, Bootstrap &amp; JS</h2>
+                  <p class="small text-muted mb-2">Interactive learning progress synced in your browser.</p>
+                  <div class="small fw-semibold text-primary">Click &ldquo;Mark Done&rdquo; to update %</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Module Progress Table -->
+        <div class="col-lg-8 dash-anim-3">
+          <section class="surface-card overflow-hidden h-100">
+            <div class="p-3 px-4 border-bottom flex-between bg-light bg-opacity-50">
+              <div>
+                <h2 class="h6 fw-bold mb-0">Module Progress</h2>
+                <span class="small text-muted">Click any module title to open its examples</span>
+              </div>
+              <span class="badge bg-primary-subtle text-primary rounded-pill px-3 py-1" id="userProgressPill">2 / 5 Done</span>
+            </div>
+            <div class="table-responsive">
+              <table class="table table-hover mb-0 clean-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Module</th>
+                    <th scope="col">Key Topics</th>
+                    <th scope="col">Status</th>
+                    <th scope="col" class="text-end">Action</th>
+                  </tr>
+                </thead>
+                <tbody id="userProgressTableBody"></tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- Profile Card -->
+      <section class="surface-card p-4 dash-anim-4">
+        <div class="d-flex align-items-center gap-3 mb-3 pb-3 border-bottom">
+          <span class="dash-icon-box bg-primary-subtle text-primary"><i class="bi bi-person-gear"></i></span>
+          <div>
+            <h2 class="h6 fw-bold mb-0">Profile Settings</h2>
+            <p class="text-muted small mb-0">Keep your display name and email updated.</p>
+          </div>
+        </div>
+        <form id="userProfileForm">
+          <div class="row g-3">
+            <div class="col-md-4">
+              <label for="profileName" class="form-label small fw-semibold">Full Name</label>
+              <div class="input-group input-group-sm">
+                <span class="input-group-text bg-white text-muted"><i class="bi bi-person"></i></span>
+                <input type="text" class="form-control" id="profileName" placeholder="Your full name" required>
+              </div>
+            </div>
+            <div class="col-md-5">
+              <label for="profileEmail" class="form-label small fw-semibold">Email Address</label>
+              <div class="input-group input-group-sm">
+                <span class="input-group-text bg-white text-muted"><i class="bi bi-envelope"></i></span>
+                <input type="email" class="form-control" id="profileEmail" placeholder="you@example.com" required>
+              </div>
+            </div>
+            <div class="col-md-3 d-flex align-items-end">
+              <button type="submit" class="btn btn-dark btn-sm w-100 fw-semibold py-2">
+                <i class="bi bi-check2 me-1"></i>Save Profile
+              </button>
+            </div>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="appToast" class="toast align-items-center text-bg-dark border-0 shadow" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body small fw-medium" id="toastMessage">Saved</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

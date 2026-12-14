@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend application</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="top" data-page="home">
+  <!-- =====================================================================
+       4-SIDE INTRO ANIMATION OVERLAY (Settles 1-by-1 -> 3s -> login.html)
+       ===================================================================== -->
+  <div id="introOverlay" class="intro-overlay" role="dialog" aria-modal="true" aria-labelledby="introHeading">
+    <div class="text-center mb-4">
+      <img src="assets/images/logo.svg" alt="Frontend Application Logo" class="brand-logo-img mb-2">
+      <h2 class="h5 fw-bold mb-0" id="introHeading">Frontend Application</h2>
+    </div>
+
+    <div class="intro-stage-row mb-4">
+      <a href="html.html" class="intro-pill intro-from-left">
+        <i class="bi bi-filetype-html text-danger fs-5"></i>
+        <span>HTML</span>
+      </a>
+      <a href="css.html" class="intro-pill intro-from-top">
+        <i class="bi bi-filetype-css text-primary fs-5"></i>
+        <span>CSS</span>
+      </a>
+      <a href="bootstrap.html" class="intro-pill intro-from-bottom">
+        <i class="bi bi-bootstrap text-purple fs-5"></i>
+        <span>Bootstrap</span>
+      </a>
+      <a href="js.html" class="intro-pill intro-from-right">
+        <i class="bi bi-filetype-js text-warning fs-5"></i>
+        <span>JS</span>
+      </a>
+    </div>
+
+    <button type="button" class="btn btn-link btn-sm text-muted text-decoration-none" id="skipIntroBtn">
+      Skip
+    </button>
+  </div>
+
+  <!-- =====================================================================
+       BASIC TOP NAVBAR (Left: Logo img + text | Middle: Topics | Right: Login)
+       ===================================================================== -->
+  <header class="top-header sticky-top" id="mainHeader">
+    <nav class="navbar navbar-expand-lg py-2">
+      <div class="container">
+        <!-- Left: Logo Image + Small Text -->
+        <a class="navbar-brand d-flex align-items-center gap-2 mb-0" href="index.html?home=1">
+          <img src="assets/images/logo.svg" alt="Frontend Application Logo" class="brand-logo-img">
+          <span class="brand-subtext">Frontend Application</span>
+        </a>
+
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainTopNav" aria-controls="mainTopNav" aria-expanded="false" aria-label="Toggle top navigation">
+          <i class="bi bi-list fs-4"></i>
+        </button>
+
+        <div class="collapse navbar-collapse mt-3 mt-lg-0" id="mainTopNav">
+          <!-- Middle: HTML, CSS, BOOTSTRAP, JS -->
+          <div class="center-nav-links mx-lg-auto my-2 my-lg-0">
+            <a href="html.html" class="top-nav-link">HTML</a>
+            <a href="css.html" class="top-nav-link">CSS</a>
+            <a href="bootstrap.html" class="top-nav-link">Bootstrap</a>
+            <a href="js.html" class="top-nav-link">JS</a>
+            <a href="react.html" class="top-nav-link">React</a>
+          </div>
+
+          <!-- Right: Login -->
+          <div class="d-flex align-items-center gap-2">
+            <a href="login.html" class="btn btn-dark btn-sm" id="navAuthLink">
+              <i class="bi bi-person-circle me-1"></i><span id="navAuthLabel">Login</span>
+            </a>
+            <button type="button" class="btn btn-outline-danger btn-sm d-none" id="navLogoutBtn">Logout</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Sub-Navbar Menu Button (Opens Side Navbar with Same Items) -->
+    <div class="sub-navbar-strip">
+      <div class="container d-flex align-items-center justify-content-between">
+        <button type="button" class="menu-drawer-btn" data-bs-toggle="offcanvas" data-bs-target="#sideNavDrawer" aria-controls="sideNavDrawer">
+          <i class="bi bi-list"></i>
+          <span>Menu</span>
+        </button>
+        <button type="button" class="btn btn-link btn-sm text-decoration-none text-muted p-0" id="replayIntroBtn">
+          <i class="bi bi-play-circle me-1"></i>Replay Intro
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Side Navbar Drawer (Same Data as Top Navbar) -->
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="sideNavDrawer" aria-labelledby="sideNavDrawerLabel">
+    <div class="offcanvas-header border-bottom">
+      <div class="d-flex align-items-center gap-2">
+        <img src="assets/images/logo.svg" alt="Logo" class="brand-logo-img">
+        <h2 class="offcanvas-title h6 fw-bold mb-0" id="sideNavDrawerLabel">Frontend Application</h2>
+      </div>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close side menu"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column gap-3">
+      <div>
+        <div class="small text-muted fw-bold text-uppercase mb-2 px-2">Topics</div>
+        <nav class="d-flex flex-column gap-1" aria-label="Side topic navigation">
+          <a href="index.html?home=1" class="side-nav-link active"><i class="bi bi-house"></i>Home</a>
+          <a href="html.html" class="side-nav-link"><i class="bi bi-filetype-html"></i>HTML</a>
+          <a href="html5.html" class="side-nav-link"><i class="bi bi-play-btn"></i>HTML5</a>
+          <a href="css.html" class="side-nav-link"><i class="bi bi-filetype-css"></i>CSS</a>
+          <a href="bootstrap.html" class="side-nav-link"><i class="bi bi-bootstrap"></i>Bootstrap</a>
+          <a href="js.html" class="side-nav-link"><i class="bi bi-filetype-js"></i>JS</a>
+          <a href="react.html" class="side-nav-link"><i class="bi bi-cpu"></i>React</a>
+        </nav>
+      </div>
+
+      <div class="border-top pt-3 mt-auto">
+        <div class="small text-muted fw-bold text-uppercase mb-2 px-2">Accounts &amp; Dashboards</div>
+        <nav class="d-flex flex-column gap-1" aria-label="Side account navigation">
+          <a href="login.html?tab=register" class="side-nav-link"><i class="bi bi-person-plus"></i>Register</a>
+          <a href="login.html" class="side-nav-link"><i class="bi bi-box-arrow-in-right"></i>Login</a>
+          <a href="user-dashboard.html" class="side-nav-link"><i class="bi bi-person-badge"></i>User Dashboard</a>
+          <a href="admin-dashboard.html" class="side-nav-link admin-only-link d-none"><i class="bi bi-speedometer2"></i>Admin Dashboard</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <main class="container py-4">
+    <!-- ===================================================================
+         BANNER SECTION (4 Auto-Sliding Images: HTML, CSS, Bootstrap, JS)
+         =================================================================== -->
+    <section aria-label="Course Highlights Banner" class="mb-4">
+      <div id="heroBannerCarousel" class="carousel slide banner-carousel" data-bs-ride="carousel" data-bs-interval="2500" data-bs-pause="false">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#heroBannerCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="HTML Banner"></button>
+          <button type="button" data-bs-target="#heroBannerCarousel" data-bs-slide-to="1" aria-label="CSS Banner"></button>
+          <button type="button" data-bs-target="#heroBannerCarousel" data-bs-slide-to="2" aria-label="Bootstrap Banner"></button>
+          <button type="button" data-bs-target="#heroBannerCarousel" data-bs-slide-to="3" aria-label="JavaScript Banner"></button>
+          <button type="button" data-bs-target="#heroBannerCarousel" data-bs-slide-to="4" aria-label="React Banner"></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <a href="html.html" class="d-block">
+              <img src="assets/images/banner-html.svg" class="banner-slide-img" alt="HTML5 Banner — Tags, Attributes, Tables and Forms">
+            </a>
+          </div>
+          <div class="carousel-item">
+            <a href="css.html" class="d-block">
+              <img src="assets/images/banner-css.svg" class="banner-slide-img" alt="CSS3 Banner — Flexbox, Grid, Borders, Transforms and 2D/3D Animations">
+            </a>
+          </div>
+          <div class="carousel-item">
+            <a href="bootstrap.html" class="d-block">
+              <img src="assets/images/banner-bootstrap.svg" class="banner-slide-img" alt="Bootstrap 5 Banner — Responsive Navbar, Grid, Cards and Modals">
+            </a>
+          </div>
+          <div class="carousel-item">
+            <a href="js.html" class="d-block">
+              <img src="assets/images/banner-js.svg" class="banner-slide-img" alt="JavaScript Banner — DOM Events, Form Validation and Dashboards">
+            </a>
+          </div>
+          <div class="carousel-item">
+            <a href="react.html" class="d-block">
+              <img src="assets/images/banner-react.svg" class="banner-slide-img" alt="React and Redux Banner — HTTP Methods, State, Lifecycle, Props, Routing and Redux">
+            </a>
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroBannerCarousel" data-bs-slide="prev" aria-label="Previous slide">
+          <span class="carousel-control-prev-icon bg-dark rounded-circle p-2" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroBannerCarousel" data-bs-slide="next" aria-label="Next slide">
+          <span class="carousel-control-next-icon bg-dark rounded-circle p-2" aria-hidden="true"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CENTERED JS COLOR TOGGLE BUTTON BELOW BANNER
+         =================================================================== -->
+    <section class="text-center mb-5" aria-label="JavaScript Color Demo">
+      <div class="d-flex flex-column align-items-center gap-3">
+        <p id="colorDemoText" class="color-demo-text mb-0">
+          Welcome to Frontend Application — Click the button below to change text background color and text color.
+        </p>
+        <button type="button" class="btn btn-dark btn-sm px-4 fw-semibold" id="changeColorBtn">
+          Change Text &amp; Background Color
+        </button>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CARDS SECTION (HTML, CSS, Bootstrap, JS with Box Shadow & Click for More)
+         =================================================================== -->
+    <section id="topicsSection" aria-label="Frontend Core Topics">
+      <div class="flex-between mb-4">
+        <div>
+          <h1 class="h4 fw-bold mb-1">Frontend Learning Modules</h1>
+          <p class="text-muted small mb-0">Explore live classroom examples for each topic or sign in to open User / Admin Dashboards.</p>
+        </div>
+        <a href="login.html?tab=register" class="btn btn-outline-dark btn-sm fw-semibold">
+          Register for Dashboard Access &rarr;
+        </a>
+      </div>
+
+      <div class="row g-4 justify-content-center" id="topicCardsGrid">
+        <!-- Rendered from JS (5 default cards including HTML5) -->
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER SECTION
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 align-items-start pb-3 border-bottom">
+        <div class="col-md-5">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <img src="assets/images/logo.svg" alt="Frontend Application Logo" class="brand-logo-img">
+            <span class="fw-bold">Frontend Application</span>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <h2 class="h6 fw-bold mb-2">Modules</h2>
+          <ul class="list-unstyled d-flex flex-column gap-1 mb-0">
+            <li><a href="html.html" class="footer-link">HTML</a></li>
+            <li><a href="html5.html" class="footer-link">HTML5</a></li>
+            <li><a href="css.html" class="footer-link">CSS</a></li>
+            <li><a href="bootstrap.html" class="footer-link">Bootstrap</a></li>
+            <li><a href="js.html" class="footer-link">JavaScript</a></li>
+            <li><a href="react.html" class="footer-link">React</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4">
+          <h2 class="h6 fw-bold mb-2">Portal</h2>
+          <ul class="list-unstyled d-flex flex-column gap-1 mb-0">
+            <li><a href="login.html?tab=register" class="footer-link">Register</a></li>
+            <li><a href="login.html" class="footer-link">Login</a></li>
+            <li><a href="user-dashboard.html" class="footer-link">User Dashboard</a></li>
+            <li class="admin-only-link d-none"><a href="admin-dashboard.html" class="footer-link">Admin Dashboard</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-3 flex-between small text-muted">
+        <span>&copy; 2026 Urekhanaidu. All rights reserved.</span>
+        <div class="d-flex gap-3">
+          <a href="mailto:trainer@frontend.app" class="footer-link">Contact Trainer</a>
+          <a href="#top" class="footer-link">Back to Top &uarr;</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

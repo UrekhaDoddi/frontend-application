@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="JavaScript Card Image">
+  <rect width="800" height="480" fill="#fefce8"/>
+  <rect x="260" y="64" width="280" height="352" rx="24" fill="#ffffff" stroke="#fde68a" stroke-width="2"/>
+  <rect x="330" y="114" width="140" height="140" rx="24" fill="#eab308"/>
+  <text x="450" y="232" text-anchor="end" font-family="Segoe UI, sans-serif" font-size="68" font-weight="800" fill="#111827">JS</text>
+  <text x="400" y="325" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="28" font-weight="800" fill="#111827">JavaScript</text>
+  <text x="400" y="360" text-anchor="middle" font-family="Consolas, monospace" font-size="16" fill="#6b7280">DOM · Events · Storage</text>
+</svg>

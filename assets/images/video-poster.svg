@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="HTML5 Video Poster">
+  <defs>
+    <linearGradient id="vpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#vpBg)"/>
+  <circle cx="400" cy="210" r="56" fill="#ffffff" opacity="0.16"/>
+  <circle cx="400" cy="210" r="42" fill="#2563eb"/>
+  <polygon points="389,190 389,230 423,210" fill="#ffffff"/>
+  <text x="400" y="310" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="26" font-weight="700" fill="#ffffff">&lt;video&gt; HTML5 Player Demo</text>
+  <text x="400" y="346" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Supports MP4 / WebM with controls, poster &amp; autoplay attributes</text>
+</svg>

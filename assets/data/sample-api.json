@@ -1,0 +1,10 @@
+{
+  "status": "ok",
+  "course": "Frontend application",
+  "topicsCount": 5,
+  "sampleUser": {
+    "name": "Aarav Sharma",
+    "role": "Learner",
+    "modules": ["HTML", "HTML5", "CSS", "Bootstrap", "JS"]
+  }
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="HTML5 Card Image">
+  <rect width="800" height="480" fill="#fff7ed"/>
+  <rect x="260" y="64" width="280" height="352" rx="24" fill="#ffffff" stroke="#fed7aa" stroke-width="2"/>
+  <path d="M335 110 L465 110 L452 252 L400 268 L348 252 Z" fill="#ea580c"/>
+  <path d="M400 122 L452 122 L441 242 L400 254 Z" fill="#f97316"/>
+  <text x="400" y="216" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="60" font-weight="800" fill="#ffffff">5</text>
+  <text x="400" y="325" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="28" font-weight="800" fill="#111827">HTML5</text>
+  <text x="400" y="360" text-anchor="middle" font-family="Consolas, monospace" font-size="16" fill="#6b7280">&lt;header&gt; &lt;table&gt; &lt;form&gt;</text>
+</svg>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend application</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="top" data-page="topic">
+  <!-- Top Navbar -->
+  <header class="top-header sticky-top" id="mainHeader">
+    <nav class="navbar navbar-expand-lg py-2">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 mb-0" href="index.html?home=1">
+          <img src="assets/images/logo.svg" alt="Logo" class="brand-logo-img">
+          <span class="brand-subtext">Frontend Application</span>
+        </a>
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainTopNav" aria-controls="mainTopNav" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="bi bi-list fs-4"></i>
+        </button>
+        <div class="collapse navbar-collapse mt-3 mt-lg-0" id="mainTopNav">
+          <div class="center-nav-links mx-lg-auto my-2 my-lg-0">
+            <a href="html.html" class="top-nav-link">HTML</a>
+            <a href="css.html" class="top-nav-link">CSS</a>
+            <a href="bootstrap.html" class="top-nav-link">Bootstrap</a>
+            <a href="js.html" class="top-nav-link">JS</a>
+            <a href="react.html" class="top-nav-link active">React</a>
+          </div>
+          <div class="d-flex align-items-center gap-2">
+            <a href="login.html" class="btn btn-dark btn-sm" id="navAuthLink"><span id="navAuthLabel">Login</span></a>
+            <button type="button" class="btn btn-outline-danger btn-sm d-none" id="navLogoutBtn">Logout</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="sub-navbar-strip">
+      <div class="container">
+        <button type="button" class="menu-drawer-btn" data-bs-toggle="offcanvas" data-bs-target="#sideNavDrawer" aria-controls="sideNavDrawer">
+          <i class="bi bi-list"></i>
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Side Navbar Drawer -->
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="sideNavDrawer" aria-labelledby="sideNavDrawerLabel">
+    <div class="offcanvas-header border-bottom">
+      <h2 class="offcanvas-title h6 fw-bold mb-0" id="sideNavDrawerLabel">Frontend Application</h2>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column gap-2">
+      <a href="index.html?home=1" class="side-nav-link"><i class="bi bi-house"></i>Home</a>
+      <a href="html.html" class="side-nav-link"><i class="bi bi-filetype-html"></i>HTML</a>
+      <a href="html5.html" class="side-nav-link"><i class="bi bi-play-btn"></i>HTML5</a>
+      <a href="css.html" class="side-nav-link"><i class="bi bi-filetype-css"></i>CSS</a>
+      <a href="bootstrap.html" class="side-nav-link"><i class="bi bi-bootstrap"></i>Bootstrap</a>
+      <a href="js.html" class="side-nav-link"><i class="bi bi-filetype-js"></i>JS</a>
+      <a href="react.html" class="side-nav-link active"><i class="bi bi-cpu"></i>React</a>
+      <hr>
+      <a href="login.html" class="side-nav-link"><i class="bi bi-person-circle"></i>Login / Register</a>
+      <a href="user-dashboard.html" class="side-nav-link"><i class="bi bi-person-badge"></i>User Dashboard</a>
+      <a href="admin-dashboard.html" class="side-nav-link admin-only-link d-none"><i class="bi bi-speedometer2"></i>Admin Dashboard</a>
+    </div>
+  </div>
+
+  <main class="container py-4 py-lg-5">
+    <!-- Module Header & 70/30 Weight Bar -->
+    <div class="flex-between mb-4">
+      <div>
+        <span class="badge bg-info-subtle text-info-emphasis mb-2">MODULE 05</span>
+        <h1 class="h3 fw-bold mb-1">React &amp; Redux — Interactive Overview</h1>
+        <p class="text-muted small mb-0">Live classroom simulations covering the 70% core React concepts and 30% Redux state management.</p>
+      </div>
+      <a href="index.html?home=1" class="btn btn-outline-dark btn-sm">&larr; Back to Home</a>
+    </div>
+
+    <section class="surface-card p-3 px-4 mb-4 dash-anim-1" aria-label="Course Weightage">
+      <div class="d-flex justify-content-between small fw-semibold mb-2">
+        <span class="text-primary">Core React (70%): HTTP Methods · State · Lifecycle · Props · Routing</span>
+        <span class="text-purple">Redux (30%)</span>
+      </div>
+      <div class="progress" style="height: 10px; border-radius: 999px;">
+        <div class="progress-bar bg-primary" role="progressbar" style="width: 70%;" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+        <div class="progress-bar" role="progressbar" style="width: 30%; background-color: #7c3aed;" aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PART 1: CORE REACT (70%)
+         =================================================================== -->
+    <div class="d-flex align-items-center gap-2 mb-3">
+      <span class="badge bg-primary">70% CORE</span>
+      <h2 class="h5 fw-bold mb-0">Core React Concepts</h2>
+    </div>
+
+    <div class="row g-3 mb-5">
+      <!-- 1. HTTP Methods -->
+      <div class="col-12 col-lg-6 dash-anim-1">
+        <article class="js-topic-card">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <span class="module-icon-badge" style="background-color: #eff6ff; color: #2563eb;"><i class="bi bi-arrow-left-right"></i></span>
+            <h3 class="h6 fw-bold mb-0">1. HTTP Methods</h3>
+          </div>
+          <p class="text-muted small mb-2">Connect React components to backend REST APIs using <code>GET</code>, <code>POST</code>, <code>PUT</code>, and <code>DELETE</code>.</p>
+          <div class="d-flex flex-wrap gap-2 mb-2">
+            <button type="button" class="btn btn-outline-primary btn-sm react-http-btn" data-method="GET">GET</button>
+            <button type="button" class="btn btn-outline-success btn-sm react-http-btn" data-method="POST">POST</button>
+            <button type="button" class="btn btn-outline-warning btn-sm react-http-btn" data-method="PUT">PUT</button>
+            <button type="button" class="btn btn-outline-danger btn-sm react-http-btn" data-method="DELETE">DELETE</button>
+          </div>
+          <div class="js-code-snippet">fetch(url, { method: "GET | POST | PUT | DELETE" })</div>
+          <pre class="js-output-box" id="reactHttpOut">Click a method button to simulate request &amp; response</pre>
+        </article>
+      </div>
+
+      <!-- 2. State (useState) -->
+      <div class="col-12 col-lg-6 dash-anim-2">
+        <article class="js-topic-card">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <span class="module-icon-badge" style="background-color: #ecfdf5; color: #15803d;"><i class="bi bi-sliders"></i></span>
+            <h3 class="h6 fw-bold mb-0">2. State (<code>useState</code>)</h3>
+          </div>
+          <p class="text-muted small mb-2">Component-owned data that automatically triggers a UI re-render whenever updated.</p>
+          <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+            <button type="button" class="btn btn-dark btn-sm" id="reactStateInc">+ Count</button>
+            <button type="button" class="btn btn-outline-secondary btn-sm" id="reactStateDec">− Count</button>
+            <button type="button" class="btn btn-outline-primary btn-sm" id="reactStateToggle">Toggle Status</button>
+          </div>
+          <div class="js-code-snippet">const [count, setCount] = useState(0);
+const [online, setOnline] = useState(true);</div>
+          <pre class="js-output-box" id="reactStateOut">{ count: 0, online: true }</pre>
+        </article>
+      </div>
+
+      <!-- 3. Props (Parent -> Child) -->
+      <div class="col-12 col-lg-4 dash-anim-2">
+        <article class="js-topic-card">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <span class="module-icon-badge" style="background-color: #fff7ed; color: #ea580c;"><i class="bi bi-box-arrow-in-right"></i></span>
+            <h3 class="h6 fw-bold mb-0">3. Props (Parent &rarr; Child)</h3>
+          </div>
+          <p class="text-muted small mb-2">Pass read-only data from a parent component into reusable child components.</p>
+          <div class="row g-2 mb-2">
+            <div class="col-6">
+              <input type="text" class="form-control form-control-sm" id="reactPropName" value="Aarav" aria-label="Prop name" placeholder="name prop">
+            </div>
+            <div class="col-6">
+              <input type="text" class="form-control form-control-sm" id="reactPropRole" value="Student" aria-label="Prop role" placeholder="role prop">
+            </div>
+          </div>
+          <div class="js-code-snippet" id="reactPropCode">&lt;ProfileCard name="Aarav" role="Student" /&gt;</div>
+          <pre class="js-output-box" id="reactPropOut">Child rendered: Hello Aarav (Student)</pre>
+        </article>
+      </div>
+
+      <!-- 4. Component Lifecycle -->
+      <div class="col-12 col-lg-4 dash-anim-3">
+        <article class="js-topic-card">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <span class="module-icon-badge" style="background-color: #fef2f2; color: #dc2626;"><i class="bi bi-arrow-repeat"></i></span>
+            <h3 class="h6 fw-bold mb-0">4. Component Lifecycle</h3>
+          </div>
+          <p class="text-muted small mb-2">Control <strong>Mount</strong>, <strong>Update</strong>, and <strong>Unmount</strong> phases with <code>useEffect</code>.</p>
+          <div class="d-flex flex-wrap gap-1 mb-2">
+            <button type="button" class="btn btn-outline-success btn-sm py-0 px-2" id="reactLifeMount">Mount</button>
+            <button type="button" class="btn btn-outline-primary btn-sm py-0 px-2" id="reactLifeUpdate">Update</button>
+            <button type="button" class="btn btn-outline-danger btn-sm py-0 px-2" id="reactLifeUnmount">Unmount</button>
+          </div>
+          <div class="js-code-snippet">useEffect(() => { /* mount/update */
+  return () => { /* cleanup */ };
+}, [dep]);</div>
+          <pre class="js-output-box" id="reactLifeOut">Ready — click Mount, Update, or Unmount</pre>
+        </article>
+      </div>
+
+      <!-- 5. Routing -->
+      <div class="col-12 col-lg-4 dash-anim-4">
+        <article class="js-topic-card">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <span class="module-icon-badge" style="background-color: #f3e8ff; color: #7c3aed;"><i class="bi bi-signpost-split"></i></span>
+            <h3 class="h6 fw-bold mb-0">5. Routing</h3>
+          </div>
+          <p class="text-muted small mb-2">Switch pages in a Single Page App without full browser reloads (<code>react-router-dom</code>).</p>
+          <div class="d-flex flex-wrap gap-1 mb-2">
+            <button type="button" class="btn btn-dark btn-sm py-0 px-2 react-route-btn" data-route="/">/</button>
+            <button type="button" class="btn btn-outline-secondary btn-sm py-0 px-2 react-route-btn" data-route="/about">/about</button>
+            <button type="button" class="btn btn-outline-secondary btn-sm py-0 px-2 react-route-btn" data-route="/courses">/courses</button>
+            <button type="button" class="btn btn-outline-secondary btn-sm py-0 px-2 react-route-btn" data-route="/contact">/contact</button>
+          </div>
+          <div class="js-code-snippet" id="reactRouteCode">&lt;Route path="/" element={&lt;Home /&gt;} /&gt;</div>
+          <pre class="js-output-box" id="reactRouteOut">URL: /  -&gt;  Rendering &lt;Home /&gt; component</pre>
+        </article>
+      </div>
+    </div>
+
+    <!-- ===================================================================
+         PART 2: REDUX (REMAINING 30%)
+         =================================================================== -->
+    <div class="d-flex align-items-center gap-2 mb-3">
+      <span class="badge" style="background-color: #7c3aed;">30% REDUX</span>
+      <h2 class="h5 fw-bold mb-0">Redux — Centralized State Management</h2>
+    </div>
+
+    <section class="surface-card p-4 dash-anim-4" aria-label="Redux Store Simulator">
+      <!-- Flow Pills -->
+      <div class="d-flex flex-wrap align-items-center gap-2 mb-4 small fw-semibold">
+        <span class="pill-tag bg-light">1. UI Action</span>
+        <i class="bi bi-arrow-right text-muted"></i>
+        <span class="pill-tag" style="background-color: #eff6ff; color: #1d4ed8; border-color: #bfdbfe;">2. dispatch(action)</span>
+        <i class="bi bi-arrow-right text-muted"></i>
+        <span class="pill-tag" style="background-color: #f3e8ff; color: #7c3aed; border-color: #ddd6fe;">3. Reducer</span>
+        <i class="bi bi-arrow-right text-muted"></i>
+        <span class="pill-tag" style="background-color: #ecfdf5; color: #15803d; border-color: #bbf7d0;">4. Store</span>
+        <i class="bi bi-arrow-right text-muted"></i>
+        <span class="pill-tag bg-dark text-white border-0">5. UI Updates</span>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <h3 class="h6 fw-bold mb-2">Dispatch Actions</h3>
+          <p class="text-muted small mb-3">Trigger actions below to update the simulated Redux Store through a pure reducer function.</p>
+          <div class="d-flex flex-wrap gap-2 mb-3">
+            <button type="button" class="btn btn-dark btn-sm redux-dispatch-btn" data-action="INCREMENT">INCREMENT</button>
+            <button type="button" class="btn btn-outline-secondary btn-sm redux-dispatch-btn" data-action="DECREMENT">DECREMENT</button>
+            <button type="button" class="btn btn-outline-primary btn-sm redux-dispatch-btn" data-action="SET_USER">SET_USER</button>
+            <button type="button" class="btn btn-outline-danger btn-sm redux-dispatch-btn" data-action="RESET">RESET</button>
+          </div>
+          <div class="js-code-snippet mb-0">switch (action.type) {
+  case "INCREMENT": return { ...state, count: state.count + 1 };
+  case "DECREMENT": return { ...state, count: state.count - 1 };
+  case "SET_USER": return { ...state, user: action.payload };
+  default: return state;
+}</div>
+        </div>
+
+        <div class="col-lg-3">
+          <h3 class="h6 fw-bold mb-2">Global Store State</h3>
+          <pre class="js-output-box" id="reduxStoreOut" style="min-height: 120px;"></pre>
+        </div>
+
+        <div class="col-lg-4">
+          <h3 class="h6 fw-bold mb-2">Action Log</h3>
+          <pre class="js-output-box" id="reduxLogOut" style="min-height: 120px;">Waiting for dispatch...</pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container flex-between small text-muted">
+      <span>&copy; 2026 Urekhanaidu. All rights reserved.</span>
+      <a href="login.html?tab=register" class="footer-link">Register &amp; Open Dashboards &rarr;</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

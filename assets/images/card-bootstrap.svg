@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Bootstrap Card Image">
+  <rect width="800" height="480" fill="#f5f3ff"/>
+  <rect x="260" y="64" width="280" height="352" rx="24" fill="#ffffff" stroke="#ddd6fe" stroke-width="2"/>
+  <rect x="330" y="114" width="140" height="140" rx="28" fill="#7c3aed"/>
+  <text x="400" y="210" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="82" font-weight="800" fill="#ffffff">B</text>
+  <text x="400" y="325" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="28" font-weight="800" fill="#111827">Bootstrap 5</text>
+  <text x="400" y="360" text-anchor="middle" font-family="Consolas, monospace" font-size="16" fill="#6b7280">.row .col .navbar</text>
+</svg>

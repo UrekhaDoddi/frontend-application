@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" role="img" aria-label="Frontend Application Visual">
+  <defs>
+    <linearGradient id="bgAuth" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <linearGradient id="emblem" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="420" rx="24" fill="url(#bgAuth)"/>
+  <circle cx="210" cy="185" r="118" fill="#ffffff" opacity="0.75"/>
+  <!-- Center Frontend Emblem -->
+  <rect x="145" y="120" width="130" height="130" rx="30" fill="url(#emblem)"/>
+  <path d="M192 162 L170 185 L192 208" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M228 162 L250 185 L228 208" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="217" y1="158" x2="203" y2="212" stroke="#93c5fd" stroke-width="8" stroke-linecap="round"/>
+  <!-- 4 Floating Tech Badges -->
+  <rect x="52" y="76" width="84" height="34" rx="17" fill="#ffffff" stroke="#fed7aa" stroke-width="2"/>
+  <text x="94" y="98" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#ea580c">HTML5</text>
+
+  <rect x="284" y="76" width="84" height="34" rx="17" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+  <text x="326" y="98" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#2563eb">CSS3</text>
+
+  <rect x="44" y="286" width="104" height="34" rx="17" fill="#ffffff" stroke="#ddd6fe" stroke-width="2"/>
+  <text x="96" y="308" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#7c3aed">Bootstrap</text>
+
+  <rect x="278" y="286" width="92" height="34" rx="17" fill="#ffffff" stroke="#fde68a" stroke-width="2"/>
+  <text x="324" y="308" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#ca8a04">JS</text>
+
+  <text x="210" y="366" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#1e293b">Frontend Application</text>
+</svg>

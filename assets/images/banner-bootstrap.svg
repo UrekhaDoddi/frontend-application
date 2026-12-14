@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="Bootstrap 5 Banner">
+  <defs>
+    <linearGradient id="bsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5f3ff"/>
+      <stop offset="100%" stop-color="#ede9fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" fill="url(#bsBg)"/>
+  <circle cx="1020" cy="110" r="180" fill="#ddd6fe" opacity="0.55"/>
+  <rect x="88" y="88" width="120" height="32" rx="16" fill="#7c3aed"/>
+  <text x="148" y="109" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#ffffff">MODULE 03</text>
+  <text x="88" y="176" font-family="Segoe UI, sans-serif" font-size="48" font-weight="800" fill="#111827">Bootstrap 5 Framework</text>
+  <text x="88" y="222" font-family="Segoe UI, sans-serif" font-size="22" fill="#4b5563">Responsive Navbar, Side Offcanvas, Grid Breakpoints, Cards, Carousel &amp; Modals</text>
+  <rect x="88" y="260" width="230" height="44" rx="10" fill="#111827"/>
+  <text x="203" y="288" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" fill="#ffffff">row · col-md-* · btn</text>
+  <g transform="translate(830, 80)">
+    <rect x="0" y="0" width="270" height="250" rx="20" fill="#ffffff" stroke="#ddd6fe" stroke-width="2"/>
+    <rect x="82" y="44" width="106" height="106" rx="22" fill="#7c3aed"/>
+    <text x="135" y="118" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="62" font-weight="800" fill="#ffffff">B</text>
+    <text x="135" y="196" text-anchor="middle" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#374151">.navbar .offcanvas</text>
+    <text x="135" y="222" text-anchor="middle" font-family="Consolas, monospace" font-size="14" fill="#6b7280">.carousel .card</text>
+  </g>
+</svg>
